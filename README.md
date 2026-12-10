@@ -12,6 +12,7 @@ Incluye un selector de castellano e inglés que traduce la navegación y el cont
 
 ## Proyectos
 
+- **dVRK Robotic Simulation:** simulación robótica con PyBullet y modelos del da Vinci Research Kit, centrada en el control del movimiento, el agarre por contacto y la coordinación de dos brazos sobre un modelo sintético.
 - **Olist E-Commerce:** organización y depuración de datos de comercio electrónico, análisis con SQL y panel interactivo con PostgreSQL, Python y Streamlit.
 - **Playing Card Classification:** clasificación de imágenes de cartas mediante redes convolucionales y transfer learning.
 - **Chipless RFID Classification:** identificación de etiquetas RFID sin chip a partir de señales ruidosas mediante machine learning y deep learning.

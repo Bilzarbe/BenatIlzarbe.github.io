@@ -147,9 +147,22 @@ if section == "about":
     ))
 
 elif section == "projects":
-    heading("PORTFOLIO", tr("Proyectos de inteligencia artificial y datos", "AI and data projects"),
-            tr("Una selección de mis trabajos académicos y su enfoque.", "A selection of my academic projects and their focus."))
+    heading("PORTFOLIO", tr("Proyectos de IA, datos y robótica", "AI, data and robotics projects"),
+            tr("Una selección de mis proyectos y su enfoque.", "A selection of my projects and their focus."))
     projects = [
+        {
+            "area": tr("ROBÓTICA / SIMULACIÓN", "ROBOTICS / SIMULATION"),
+            "name": "dVRK Robotic Simulation",
+            "description": tr(
+                "Prototipo de simulación robótica con modelos del da Vinci Research Kit. Se centra en el control del movimiento, "
+                "el agarre por contacto y la coordinación de dos brazos sobre un modelo sintético.",
+                "A robotics simulation prototype using da Vinci Research Kit models. It focuses on motion control, "
+                "contact-based grasping and coordinating two arms on a synthetic model.",
+            ),
+            "tags": ["Python", "PyBullet", "dVRK"],
+            "url": "https://github.com/Bilzarbe/robot-pybullet-pick-place",
+            "button": tr("Ver proyecto de robótica en GitHub", "View robotics project on GitHub"),
+        },
         {
             "area": tr("BASES DE DATOS / ANÁLISIS", "DATABASES / ANALYTICS"),
             "name": "Olist E-Commerce",
